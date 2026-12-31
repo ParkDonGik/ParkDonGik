@@ -1,16 +1,18 @@
-## Hi there 👋
+<!-- profile:generated -->
+# Hi, I'm ParkDonGik
 
-<!--
-**ParkDonGik/ParkDonGik** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Mainly writing ParkDonGik; occasionally documenting what I learn.
 
-Here are some ideas to get you started:
+### Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| Repository | Description | Language |
+|---|---|---|
+| [snippets-1375](https://github.com/ParkDonGik/snippets-1375) | Learning project and experiments. | - |
+| [PDI-Project](https://github.com/ParkDonGik/PDI-Project) | Learning project and experiments. | - |
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=ParkDonGik&theme=github_dark&hide_border=true" />
+
+<img src="https://streak-stats.demolab.com?user=ParkDonGik&theme=github_dark&hide_border=true" height="150" />
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ParkDonGik&layout=compact&theme=github_dark" height="150" />
+
